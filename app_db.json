@@ -1560,6 +1560,14 @@
     },
     {
         "regex": {
+            "windows": "vibe.?typer.*.exe"
+        },
+        "name": "Vibe Typer website",
+        "webLink": { "href": "https://vibetyper.com/voice-typing-linux" },
+        "mainMessage": "You can download Vibe Typer for Zorin OS from the web"
+    },
+    {
+        "regex": {
             "windows": "trello.*.installer.*.exe"
         },
         "name": "Trello",
