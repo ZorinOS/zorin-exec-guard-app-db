@@ -1,3 +1,9 @@
+zorin-exec-guard-app-db (1.6.3) noble; urgency=medium
+
+  * Fixed wording configuration in some app listings
+
+ -- Artyom Zorin <azorin@zoringroup.com>  Wed, 02 Dec 2026 21:08:47 +0000
+
 zorin-exec-guard-app-db (1.6.2) noble; urgency=medium
 
   * Updated Grammarly listing

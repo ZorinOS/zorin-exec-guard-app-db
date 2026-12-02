@@ -1100,12 +1100,9 @@
         "regex": {
             "windows": "lightworks_windows.*.exe"
         },
-        "name": "Lightworks",
+        "name": "Lightworks website",
         "webLink": { "href": "https://lwks.com/pricing" },
-        "mainMessage": "You can download Lightworks (Linux .deb package) for Zorin OS from the web",
-        "alternative": {
-            "name": "Lightworks website"
-        }
+        "mainMessage": "You can download Lightworks (Linux .deb package) for Zorin OS from the web"
     },
     {
         "regex": {
@@ -1217,241 +1214,181 @@
         "regex": {
             "windows": "artcraft-launcher.*.(exe|msi)"
         },
-        "name": "ArtCraft Launcher",
+        "name": "ArtCraft Launcher webpage",
         "webLink": { "href": "https://getartcraft.com/" },
         "mainMessage": "You can download ArtCraft Launcher (Linux Debian package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.artcraft-launcher.desktop",
-        "alternative": {
-            "name": "ArtCraft website"
-        }
+        "desktopLauncher": "ai.storyteller.artcraft-launcher.desktop"
     },
     {
         "regex": {
             "windows": "photocraft.*.(exe|msi)"
         },
-        "name": "PhotoCraft",
+        "name": "PhotoCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/photocraft#get-it" },
         "mainMessage": "You can download PhotoCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.photocraft.desktop",
-        "alternative": {
-            "name": "PhotoCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.photocraft.desktop"
     },
     {
         "regex": {
             "windows": "vectorcraft.*.(exe|msi)"
         },
-        "name": "VectorCraft",
+        "name": "VectorCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/vectorcraft#get-it" },
         "mainMessage": "You can download VectorCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.vectorcraft.desktop",
-        "alternative": {
-            "name": "VectorCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.vectorcraft.desktop"
     },
     {
         "regex": {
             "windows": "filmcraft.*.(exe|msi)"
         },
-        "name": "FilmCraft",
+        "name": "FilmCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/filmcraft#get-it" },
         "mainMessage": "You can download FilmCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.filmcraft.desktop",
-        "alternative": {
-            "name": "FilmCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.filmcraft.desktop"
     },
     {
         "regex": {
             "windows": "lightcraft.*.(exe|msi)"
         },
-        "name": "LightCraft",
+        "name": "LightCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/lightcraft#get-it" },
         "mainMessage": "You can download LightCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.lightcraft.desktop",
-        "alternative": {
-            "name": "LightCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.lightcraft.desktop"
     },
     {
         "regex": {
             "windows": "pdfcraft.*.(exe|msi)"
         },
-        "name": "PdfCraft",
+        "name": "PdfCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/pdfcraft#get-it" },
         "mainMessage": "You can download PdfCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.pdfcraft.desktop",
-        "alternative": {
-            "name": "PdfCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.pdfcraft.desktop"
     },
     {
         "regex": {
             "windows": "effectcraft.*.(exe|msi)"
         },
-        "name": "EffectCraft",
+        "name": "EffectCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/effectcraft#get-it" },
         "mainMessage": "You can download EffectCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.effectcraft.desktop",
-        "alternative": {
-            "name": "EffectCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.effectcraft.desktop"
     },
     {
         "regex": {
             "windows": "anicraft.*.(exe|msi)"
         },
-        "name": "AniCraft",
+        "name": "AniCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/anicraft#get-it" },
         "mainMessage": "You can download AniCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.anicraft.desktop",
-        "alternative": {
-            "name": "AniCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.anicraft.desktop"
     },
     {
         "regex": {
             "windows": "designcraft.*.(exe|msi)"
         },
-        "name": "DesignCraft",
+        "name": "DesignCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/designcraft#get-it" },
         "mainMessage": "You can download DesignCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.designcraft.desktop",
-        "alternative": {
-            "name": "DesignCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.designcraft.desktop"
     },
     {
         "regex": {
             "windows": "figcraft.*.(exe|msi)"
         },
-        "name": "FigCraft",
+        "name": "FigCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/figcraft#get-it" },
         "mainMessage": "You can download FigCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.figcraft.desktop",
-        "alternative": {
-            "name": "FigCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.figcraft.desktop"
     },
     {
         "regex": {
             "windows": "texturecraft.*.(exe|msi)"
         },
-        "name": "TextureCraft",
+        "name": "TextureCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/texturecraft#get-it" },
         "mainMessage": "You can download TextureCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.texturecraft.desktop",
-        "alternative": {
-            "name": "TextureCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.texturecraft.desktop"
     },
     {
         "regex": {
             "windows": "materialcraft.*.(exe|msi)"
         },
-        "name": "MaterialCraft",
+        "name": "MaterialCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/materialcraft#get-it" },
         "mainMessage": "You can download MaterialCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.materialcraft.desktop",
-        "alternative": {
-            "name": "MaterialCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.materialcraft.desktop"
     },
     {
         "regex": {
             "windows": "soundcraft.*.(exe|msi)"
         },
-        "name": "SoundCraft",
+        "name": "SoundCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/soundcraft#get-it" },
         "mainMessage": "You can download SoundCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.soundcraft.desktop",
-        "alternative": {
-            "name": "SoundCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.soundcraft.desktop"
     },
     {
         "regex": {
             "windows": "wordcraft.*.(exe|msi)"
         },
-        "name": "WordCraft",
+        "name": "WordCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/wordcraft#get-it" },
         "mainMessage": "You can download WordCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.wordcraft.desktop",
-        "alternative": {
-            "name": "WordCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.wordcraft.desktop"
     },
     {
         "regex": {
             "windows": "deckcraft.*.(exe|msi)"
         },
-        "name": "DeckCraft",
+        "name": "DeckCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/deckcraft#get-it" },
         "mainMessage": "You can download DeckCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.deckcraft.desktop",
-        "alternative": {
-            "name": "DeckCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.deckcraft.desktop"
     },
     {
         "regex": {
             "windows": "cadcraft.*.(exe|msi)"
         },
-        "name": "CADCraft",
+        "name": "CADCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/cadcraft#get-it" },
         "mainMessage": "You can download CADCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.cadcraft.desktop",
-        "alternative": {
-            "name": "CADCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.cadcraft.desktop"
     },
     {
         "regex": {
             "windows": "gridcraft.*.(exe|msi)"
         },
-        "name": "GridCraft",
+        "name": "GridCraft webpage",
         "webLink": { "href": "https://getartcraft.com/apps/gridcraft#get-it" },
         "mainMessage": "You can download GridCraft (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.gridcraft.desktop",
-        "alternative": {
-            "name": "GridCraft webpage"
-        }
+        "desktopLauncher": "ai.storyteller.gridcraft.desktop"
     },
     {
         "regex": {
             "windows": "craft-anything.*.(exe|msi)"
         },
-        "name": "Craft Anything",
+        "name": "Craft Anything webpage",
         "webLink": { "href": "https://getartcraft.com/apps/craft-anything#get-it" },
         "mainMessage": "You can download Craft Anything (Linux Debian standalone package) for Zorin OS from the web",
-        "desktopLauncher": "ai.storyteller.craft-anything.desktop",
-        "alternative": {
-            "name": "Craft Anything webpage"
-        }
+        "desktopLauncher": "ai.storyteller.craft-anything.desktop"
     },
     {
         "regex": {
             "windows": "mailcraft.*.(exe|msi)"
         },
-        "name": "MailCraft",
+        "name": "MailCraft website",
         "webLink": { "href": "https://mailcraft.work/personal/download/#linux" },
         "mainMessage": "You can download MailCraft (Linux .deb package) for Zorin OS from the web",
-        "desktopLauncher": "io.github.billsecond.mailcraft.desktop",
-        "alternative": {
-            "name": "MailCraft website"
-        }
+        "desktopLauncher": "io.github.billsecond.mailcraft.desktop"
     },
     {
         "regex": {
             "windows": "solidcraft.*.(exe|msi)"
         },
-        "name": "SolidCraft",
+        "name": "SolidCraft website",
         "webLink": { "href": "https://solidcraft.io/download/" },
         "mainMessage": "You can download SolidCraft (Linux DEB package) for Zorin OS from the web",
-        "desktopLauncher": "io.tangencylabs.solidcraft.desktop",
-        "alternative": {
-            "name": "SolidCraft website"
-        }
+        "desktopLauncher": "io.tangencylabs.solidcraft.desktop"
     },
     {
         "regex": {
@@ -2492,7 +2429,7 @@
         "webLink": { "href": "https://www.genymotion.com/product-desktop/download/" },
         "mainMessage": "You can download Genymotion Desktop (Linux package) for Zorin OS from the web",
         "alternative": {
-            "name": "Genymotion website"
+            "name": "Genymotion"
         }
     },
     {
@@ -2503,7 +2440,7 @@
         "webLink": { "href": "https://www.genymotion.com/product-desktop/download/" },
         "mainMessage": "You can download Genymotion Desktop (Linux package) for Zorin OS from the web",
         "alternative": {
-            "name": "Genymotion website"
+            "name": "Genymotion"
         }
     },
     {
@@ -2514,7 +2451,7 @@
         "webLink": { "href": "https://www.genymotion.com/product-desktop/download/" },
         "mainMessage": "You can download Genymotion Desktop (Linux package) for Zorin OS from the web",
         "alternative": {
-            "name": "Genymotion website"
+            "name": "Genymotion"
         }
     },
     {
@@ -2634,7 +2571,7 @@
         "webLink": { "href": "https://phcode.dev/brackets-text-editor.html" },
         "mainMessage": "Learn how to install Phoenix Code for Linux in Zorin OS",
         "alternative": {
-            "name": "Phoenix Code website"
+            "name": "Phoenix Code"
         }
     },
     {
@@ -2794,12 +2731,9 @@
         "regex": {
             "windows": "docker.*.desktop.*.installer.*.exe"
         },
-        "name": "Docker Desktop",
+        "name": "Docker Desktop website",
         "webLink": { "href": "https://docs.docker.com/desktop/setup/install/linux/ubuntu/" },
-        "mainMessage": "You can download Docker Desktop (Ubuntu package) for Zorin OS from the web",
-        "alternative": {
-            "name": "Docker Desktop website"
-        }
+        "mainMessage": "You can download Docker Desktop (Ubuntu package) for Zorin OS from the web"
     },
     {
         "regex": {
@@ -2813,12 +2747,9 @@
         "regex": {
             "windows": "cursorusersetup.*.exe"
         },
-        "name": "Cursor",
+        "name": "Cursor website",
         "webLink": { "href": "https://cursor.com/" },
-        "mainMessage": "You can download Cursor (Linux .deb package) for Zorin OS from the web",
-        "alternative": {
-            "name": "Cursor website"
-        }
+        "mainMessage": "You can download Cursor (Linux .deb package) for Zorin OS from the web"
     },
     {
         "regex": {
