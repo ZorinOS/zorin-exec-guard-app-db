@@ -1552,10 +1552,10 @@
     },
     {
         "regex": {
-            "windows": "grammarlyinstaller.*.exe"
+            "windows": "grammarly.*.exe"
         },
         "name": "Grammarly",
-        "webLink": { "href": "https://www.grammarly.com/" },
+        "webLink": { "href": "https://app.grammarly.com/" },
         "mainMessage": "You can use Grammarly on the web"
     },
     {
